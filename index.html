@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Patriotic — Editorial Authority concept prototype" />
+  <title>The Patriotic — Concept A: Editorial Authority</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="breaking-bar">
+    <div class="container breaking-inner">
+      <span class="breaking-label">Breaking</span>
+      <span>SEBI approves new framework for accredited investors in Indian startups</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container masthead">
+      <a class="brand" href="index.html" aria-label="The Patriotic home">
+        <img src="assets/logo.png" alt="The Patriotic" />
+      </a>
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-expanded="false">Search</button>
+        <button class="button button-primary" type="button" data-modal="subscribeModal">Subscribe</button>
+        <button class="menu-button" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+    <div class="container nav-wrap">
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#startups">Startups</a>
+        <a href="#funding">Funding</a>
+        <a href="#policy">Policy</a>
+        <a href="#founders">Founders</a>
+        <a href="#deep-dives">Deep Dives</a>
+        <a href="#iit">IIT &amp; Innovation</a>
+        <a href="#opinion">Opinion</a>
+      </nav>
+    </div>
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container search-panel-inner">
+        <label for="siteSearch">Search The Patriotic</label>
+        <div class="search-box-row">
+          <input id="siteSearch" type="search" placeholder="Search startups, founders, funding..." />
+          <button class="button button-dark" id="searchClose" type="button">Close</button>
+        </div>
+        <div class="search-results" id="searchResults" aria-live="polite">Try “IIT”, “funding”, “Zepto” or “SEBI”.</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero-section">
+      <div class="hero-grid">
+        <article class="hero-story">
+          <a href="article.html" class="story-link">
+            <div class="media-placeholder hero-media"><span>Quick Commerce</span></div>
+            <p class="eyebrow">Cover Story</p>
+            <h1>How Zepto Rewrote the Rules of Quick Commerce — And Left the Old Guard Scrambling</h1>
+            <p class="dek">At 22, Aadit Palicha and Kaivalya Vohra built one of India's fastest-growing grocery startups. Inside the dark stores, funding wars and the $5B question mark looming over quick commerce.</p>
+            <p class="meta">Priya Mehta <span>May 8, 2026 · 12 min read</span></p>
+          </a>
+        </article>
+
+        <aside class="top-stories">
+          <div class="section-title compact-title">
+            <h2>Top Stories Today</h2>
+          </div>
+          <article><p class="eyebrow">Funding</p><a href="article.html">Tiger Global Is Back — Writing $100M Checks in Indian Fintech Again</a><p class="meta">Rahul Sharma · May 8</p></article>
+          <article><p class="eyebrow">Policy</p><a href="article.html">SEBI's Angel Investing Overhaul: Relief for Startups, Questions for VCs</a><p class="meta">Anika Roy · May 8</p></article>
+          <article><p class="eyebrow">EVs</p><a href="article.html">Ola Electric's Path to Profitability Has One Major Obstacle Left</a><p class="meta">Ananya K. · May 7</p></article>
+          <article><p class="eyebrow">Founders</p><a href="article.html">The Second-Time Founder Playbook: Why Experience Isn't Always Enough</a><p class="meta">Vikram Nair · May 7</p></article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="membership-strip">
+      <div class="container membership-inner">
+        <div>
+          <strong>India's startup ecosystem, reported with depth.</strong>
+          <span>Independent journalism for founders, operators and investors.</span>
+        </div>
+        <button class="button button-primary" type="button" data-modal="subscribeModal">Become a member</button>
+      </div>
+    </section>
+
+    <section class="container section" id="startups">
+      <div class="section-title"><h2>From Startups</h2><a href="#">Latest coverage</a></div>
+      <div class="card-grid three-col">
+        <article class="story-card">
+          <a href="article.html"><div class="media-placeholder"><span>HealthTech</span></div></a>
+          <p class="eyebrow">HealthTech</p>
+          <h3><a href="article.html">Inside the HealthTech Gold Rush: Doctors, Data, and Disruption at Scale</a></h3>
+          <p>India has 0.7 doctors per 1,000 people. A new generation of startups believes software can bridge that gap — but at what cost?</p>
+          <p class="meta">12 min read · May 7, 2026</p>
+        </article>
+        <article class="story-card">
+          <a href="article.html"><div class="media-placeholder"><span>EdTech</span></div></a>
+          <p class="eyebrow">EdTech</p>
+          <h3><a href="article.html">EdTech's Second Wind: How Post-BYJU'S Survivors Are Reinventing Learning</a></h3>
+          <p>The carnage of 2023 cleared the field. Now a leaner, more focused wave is quietly building businesses that actually work.</p>
+          <p class="meta">Vikram Nair · May 6, 2026</p>
+        </article>
+        <article class="story-card">
+          <a href="article.html"><div class="media-placeholder"><span>AgriTech</span></div></a>
+          <p class="eyebrow">AgriTech</p>
+          <h3><a href="article.html">AgriTech's Long Game: How Data Farmers Are Feeding a Billion People</a></h3>
+          <p>Soil sensors, satellite imagery and predictive AI are transforming agriculture — but can these tools reach the farmers who need them most?</p>
+          <p class="meta">Meera Joshi · May 6, 2026</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section section-bordered" id="funding">
+      <div class="section-title"><h2>From Funding</h2><a href="#">More in Funding</a></div>
+      <div class="lead-list-grid">
+        <article class="lead-story">
+          <a href="article.html"><div class="media-placeholder wide"><span>Venture Capital</span></div></a>
+          <p class="eyebrow">Venture Capital</p>
+          <h2><a href="article.html">Micro-VCs Are Reshaping India's Funding Landscape — One Small Bet at a Time</a></h2>
+          <p>A new generation of sub-$50M funds is filling the pre-seed vacuum left by the big VCs who fled in 2023.</p>
+          <p class="meta">Aditya Roy · May 5, 2026</p>
+        </article>
+        <div class="stacked-list">
+          <article><p class="eyebrow">Funding</p><h3><a href="article.html">The $100M Bet: Why Tiger Global Is Back in Indian Fintech</a></h3><p class="meta">Rahul Sharma · May 8</p></article>
+          <article><p class="eyebrow">IPO Watch</p><h3><a href="article.html">PhysicsWallah's IPO Filing: 450 Pages of DRHP, Decoded</a></h3><p class="meta">Deepak Iyer · May 4</p></article>
+          <article><p class="eyebrow">Angel Investing</p><h3><a href="article.html">Inside India's New Wave of Operator Angels</a></h3><p class="meta">Kavita Singh · May 3</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="deep-dive" id="deep-dives">
+      <div class="container deep-dive-inner">
+        <div>
+          <p class="eyebrow light">Deep Dive · Members Only</p>
+          <h2>The Quiet Giants: How Bangalore's B2B SaaS Startups Are Winning Global Markets Without the Hype</h2>
+          <p>While consumer internet burns bright, a less glamorous but far more durable revolution is happening in enterprise software.</p>
+        </div>
+        <a class="button button-primary" href="article.html">Read full story</a>
+      </div>
+    </section>
+
+    <section class="container section" id="iit">
+      <div class="section-title"><h2>IIT &amp; Innovation</h2><span>Research → Companies</span></div>
+      <div class="lead-list-grid">
+        <article class="lead-story">
+          <a href="article.html"><div class="media-placeholder wide"><span>IIT Ecosystem</span></div></a>
+          <p class="eyebrow">DeepTech</p>
+          <h2><a href="article.html">Why IIT Madras Is Becoming India's Deep-Tech Company Factory</a></h2>
+          <p>Labs, incubation, patient capital and founder networks are turning university research into venture-scale companies.</p>
+        </article>
+        <div class="stacked-list">
+          <article><p class="eyebrow">IIT Bombay</p><h3><a href="article.html">The Robotics Founders Moving From Lab Bench to Factory Floor</a></h3></article>
+          <article><p class="eyebrow">IIT Kanpur</p><h3><a href="article.html">How Defence Research Is Creating a New Startup Pipeline</a></h3></article>
+          <article><p class="eyebrow">IIT Delhi</p><h3><a href="article.html">From Research Grant to Seed Round: Where Commercialisation Breaks</a></h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section section-bordered" id="policy">
+      <div class="section-title"><h2>Bottomline Matters</h2><span>Data · Policy · Markets</span></div>
+      <div class="lead-list-grid">
+        <article class="lead-story">
+          <p class="eyebrow">Data Story</p>
+          <h2><a href="article.html">UPI's Next Frontier: How India's Payment Stack Is Going Global</a></h2>
+          <p>From Singapore to the UAE, UPI is being exported as diplomatic infrastructure. We tracked the data behind every cross-border launch.</p>
+          <div class="mini-chart" aria-label="Illustrative UPI adoption chart">
+            <div style="height:88%"><span>88%</span></div>
+            <div style="height:72%"><span>72%</span></div>
+            <div style="height:58%"><span>58%</span></div>
+            <div style="height:44%"><span>44%</span></div>
+            <div style="height:96%"><span>96%</span></div>
+          </div>
+          <p class="chart-note">Illustrative data visualization for design review</p>
+        </article>
+        <div class="stacked-list" id="opinion">
+          <article><p class="eyebrow">Logistics</p><h3><a href="article.html">The Last Mile War: Who Controls India's Delivery Infrastructure in 2026</a></h3></article>
+          <article><p class="eyebrow">Founders</p><h3><a href="article.html">What 2026's Best Founders Know That Previous Generations Didn't</a></h3></article>
+          <article><p class="eyebrow">Opinion</p><h3><a href="article.html">India's Startup Boards Are Broken. The Governance Crisis No One Talks About</a></h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-title"><h2>Numbers That Matter</h2></div>
+      <div class="stats-grid">
+        <div><strong>$8.4B</strong><span>Total VC funding in India, Q1 2026</span></div>
+        <div><strong>117</strong><span>New unicorns added globally in 2025</span></div>
+        <div><strong>₹2.1L Cr</strong><span>UPI transaction value, April 2026</span></div>
+        <div><strong>48,000+</strong><span>Startups registered with DPIIT in 2025</span></div>
+      </div>
+    </section>
+
+    <section class="container section section-bordered" id="founders">
+      <div class="spotlight-box">
+        <p class="eyebrow">Founder Spotlight · Commissioned Profile</p>
+        <h2><a href="article.html">Building Beyond the Pitch Deck: A Founder's Journey From Idea to Institution</a></h2>
+        <p>This paid profile is intentionally separated from independent editorial coverage and clearly labelled for reader transparency.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-grid">
+        <div>
+          <p class="eyebrow light">The Weekly Briefing</p>
+          <h2>India's startup ecosystem in 5 minutes. Every Friday.</h2>
+          <p>One concise email with the stories, signals and numbers worth knowing.</p>
+        </div>
+        <form id="newsletterForm" novalidate>
+          <label for="newsletterEmail">Email address</label>
+          <div class="newsletter-row">
+            <input id="newsletterEmail" type="email" placeholder="you@company.com" required />
+            <button class="button button-primary" type="submit">Subscribe</button>
+          </div>
+          <p class="form-message" id="newsletterMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="The Patriotic" />
+        <p>India's startup journalism for builders, investors and the people shaping new India.</p>
+      </div>
+      <div><h4>Coverage</h4><a href="#startups">Startups</a><a href="#funding">Funding</a><a href="#policy">Policy</a><a href="#founders">Founders</a></div>
+      <div><h4>Sectors</h4><a href="#">Fintech</a><a href="#">HealthTech</a><a href="#">DeepTech</a><a href="#iit">IIT &amp; Innovation</a></div>
+      <div><h4>Company</h4><a href="#">About</a><a href="#">Advertise</a><a href="#">Contact</a><a href="#">Privacy</a></div>
+    </div>
+    <div class="container copyright">Concept A — Editorial Authority · Prototype for review</div>
+  </footer>
+
+  <div class="modal" id="subscribeModal" role="dialog" aria-modal="true" aria-labelledby="subscribeTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+      <p class="eyebrow">Membership</p>
+      <h2 id="subscribeTitle">Support independent startup journalism.</h2>
+      <p>This is a prototype interaction. In WordPress this action will connect to your real membership or subscription flow.</p>
+      <button class="button button-primary" type="button" data-close-modal>Got it</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
